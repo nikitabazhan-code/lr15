@@ -1,0 +1,157 @@
+* {
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  background-color: #f3f4f6;
+  color: #111827;
+}
+
+.container {
+  max-width: 520px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  margin: 0 0 20px;
+  font-size: 24px;
+  text-align: center;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+label,
+legend {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 2px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: border-color 0.2s ease;
+}
+
+input.valid,
+select.valid,
+textarea.valid {
+  border-color: #16a34a;
+}
+
+input.invalid,
+select.invalid,
+textarea.invalid {
+  border-color: #dc2626;
+}
+
+.password-wrapper {
+  display: flex;
+  gap: 8px;
+}
+
+.ghost-btn {
+  padding: 0 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #f9fafb;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.fieldset-inline {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 10px 14px;
+}
+
+.fieldset-inline label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-right: 16px;
+  margin-bottom: 0;
+  font-weight: 400;
+}
+
+.checkbox-group label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+}
+
+.error-text {
+  display: block;
+  min-height: 18px;
+  margin-top: 4px;
+  color: #dc2626;
+  font-size: 13px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+button.primary-btn {
+  flex: 1;
+  padding: 11px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button.primary-btn:hover {
+  background-color: #1d4ed8;
+}
+
+button.secondary-btn {
+  padding: 11px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #6b7280;
+  color: #ffffff;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button.secondary-btn:hover {
+  background-color: #4b5563;
+}
+
+.status-message {
+  margin-top: 16px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.status-message.success {
+  color: #16a34a;
+}
+
+.status-message.error {
+  color: #dc2626;
+}
